@@ -74,7 +74,7 @@ enum MessageType {
 model Customer {
   id            String          @id @default(uuid())
   name          String
-  phone         String          @unique  // +573219992719 (E.164 format)
+  phone         String          @unique  // +57 3XX XXX XXXX (E.164 format)
   birthDate     DateTime?       @map("birth_date") @db.Date
   rating        Int?            // 1-5 estrellas del servicio
   source        CustomerSource  @default(QR_SCAN)
@@ -282,9 +282,9 @@ Then el sistema:
 ### RF-06: Vinculación Automática Reserva → Customer
 
 ```
-Given un cliente hace una reserva con teléfono "3219992719"
+Given un cliente hace una reserva con teléfono "3XX XXX XXXX"
 When el backend procesa la reserva
-Then busca Customer con phone LIKE "%3219992719"
+Then busca Customer con phone LIKE "%3XX XXX XXXX"
 If existe → incrementa totalVisits, actualiza lastVisitAt
 If NO existe → crea Customer con source: RESERVATION
 And crea Interaction tipo "reservation" linkeado al customer
@@ -393,7 +393,7 @@ And crea Interaction tipo "reservation" linkeado al customer
 WHATSAPP_TOKEN=EAAxxxxxxxxx          # System User Token (permanente)
 WHATSAPP_PHONE_ID=123456789012345    # Phone Number ID de Meta
 WHATSAPP_BUSINESS_ID=987654321       # Business Account ID
-WHATSAPP_VERIFY_TOKEN=pachanga_2026  # Token para webhook verification
+WHATSAPP_VERIFY_TOKEN=<tu_verify_token>  # Token para webhook verification
 WHATSAPP_API_VERSION=v21.0           # Versión API Meta
 
 # CRM Config

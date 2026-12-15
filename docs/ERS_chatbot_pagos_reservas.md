@@ -45,7 +45,7 @@ Bot: "✅ ¡Recibido! Estamos verificando tu pago.
 
 → Notificación al admin:
   "🔔 PAGO RECIBIDO
-   Cliente: Juan Pérez (+573124183002)
+   Cliente: Juan Pérez (+57 3XX XXX XXXX)
    Evento: Orquesta La 33 — 29 Mar
    Monto esperado: $160.000
    Ref: PACH-290326-4G
@@ -134,7 +134,7 @@ Estado IDLE → COLLECTING_EVENT → COLLECTING_QUANTITY → AWAITING_PAYMENT �
 
 ### RF-06: Notificación al Administrador
 
-- **REQ-15:** Al recibir un comprobante válido, el sistema DEBERÁ enviar un **WhatsApp al admin** (+573124183002) con:
+- **REQ-15:** Al recibir un comprobante válido, el sistema DEBERÁ enviar un **WhatsApp al admin** (+57 3XX XXX XXXX) con:
   - Nombre y teléfono del cliente
   - Evento y tipo de entrada
   - Monto esperado vs. monto detectado en el comprobante
