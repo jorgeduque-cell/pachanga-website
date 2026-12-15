@@ -42,7 +42,7 @@ Proyecto Pachanga/
    - **Plan**: **Free**
 4. Click **Create Database**
 5. **Copia la URL de conexión** (Internal Database URL) - la necesitarás después
-postgresql://pachanga_db_user:dlqIwvSnY7J84edsv35kCclwzlNOEnWj@dpg-d6g8kgdm5p6s739mf92g-a/pachanga_db
+postgresql://pachanga_db_user:<PASSWORD>@dpg-d6g8kgdm5p6s739mf92g-a/pachanga_db
 ### 1.2 Crear Web Service para el Backend
 
 1. En Render Dashboard, click **New** → **Web Service**
